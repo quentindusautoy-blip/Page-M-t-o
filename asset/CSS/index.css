@@ -1,0 +1,159 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    transition: background-image 1s ease;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color: #333;
+    position: relative;
+}
+
+body::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+    z-index: -1;
+}
+
+.container{
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    margin-top: 30px;
+}
+
+h1{
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+.recherche{
+    margin-bottom: 20px;
+}
+
+input{
+    padding: 8px;
+    width: 60%;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+button{
+    padding: 8px 16px;
+    background-color: #4285f4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: #3367d6;
+}
+
+.meteo{
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+    display: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+.temperature{
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.details{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.detail{
+    flex: 1;
+    padding: 10px;
+    border-right: 1px solid #eee;
+}
+
+.detail:last-child{
+    border-right: none;
+}
+
+.detail div:first-child{
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.detail div:last-child{
+    font-weight: bold;
+    font-size: 18px;
+}
+.erreur{
+    display: none;
+    color: red;
+    margin-top: 20px;
+}
+
+.chargement{
+    display: none;
+    margin-top: 20px;
+    font-style: italic;
+    color: #777;
+}
+.icon{
+    width: 64px;
+    height: 64px;
+    margin: 10px auto;
+}
+
+.icon img{
+    width: 100%;
+    height: 100%;
+}
+
+footer{
+    margin-top: 30px;
+    padding: 10px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+#description{
+    font-size: 20px;
+    font-weight: 500;
+    margin: 5px 0 15px 0;
+}
+
+#nomVille{
+    margin-bottom: 5px;
+}
+
+/*Animation au chargement*/
+@keyframes pulse{
+    0% {opacity: 0.6;}
+    50%{opacity: 1;}
+    100%{opacity: 0.6;}
+}
+.chargement{
+    animation: pulse 1.5s infinite;
+}
